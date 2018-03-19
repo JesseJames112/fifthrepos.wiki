@@ -1,4 +1,4 @@
-<h2>Welcome to the fifthrepos wiki!</h2>
+<h0>Welcome to the fifthrepos wiki!</h0>
 <p>"Take some more <a href="/wiki/Tea" title="Tea">tea</a>," the March Hare said to Alice, very earnestly.</p>
 <p>"I've had <b>nothing</b> yet," Alice replied in an offended tone, "so I can't take more."</p>
 
